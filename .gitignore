@@ -1,0 +1,21 @@
+# 仅拦截会泄露凭据的真实配置与私钥证书；data/、uploads/ 等目录随全新安装包整体入库。
+
+# 真实站点配置（安装时本地生成，含数据库密码 / 密钥），绝不入库
+config/config.php
+.env
+.env.*
+
+# 私钥 / 证书
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# 本地凭据（同步脚本读取的 PAT，仅本机，绝不入库）
+token.local
+
+# IDE / 系统杂项
+.idea/
+.vscode/
+.DS_Store
